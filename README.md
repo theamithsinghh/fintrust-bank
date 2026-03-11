@@ -92,3 +92,4 @@ Then open **http://localhost:5000** and log in with `student` / `demopassword`.
 - **Backend:** Python 3.11, Flask  
 - **Data:** SQLite in `instance/` (no extra DB setup)  
 - **Containers:** `Dockerfile` + `docker-compose.yml` for one-service run
+
